@@ -24,6 +24,14 @@
 - [Rust Error Handling Basics](Rust-error-handling-basics) - Foundation concepts
 - [Patterns and Troubleshooting](Patterns-and-troubleshooting) - Best practices and solutions
 
+### Features
+- [Colored Terminal Output](Colored-Terminal-Output) - Professional CLI error visibility
+  - [Terminal Detection Guide](Terminal-Detection-Guide) - How automatic detection works
+  - [Color Scheme Reference](Color-Scheme-Reference) - Complete color mapping
+  - [Integration Guide](Colored-Integration-Guide) - Using with tracing, log, and web frameworks
+  - [Troubleshooting](Colored-Troubleshooting) - Common issues and solutions
+  - [Migration Guide](Colored-Migration-Guide) - Upgrading from non-colored versions
+
 ### Reference
 - [Masterror Error Handling](Masterror-error‐handling-wiki) - Complete reference
 
