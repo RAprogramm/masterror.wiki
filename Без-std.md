@@ -7,7 +7,7 @@
 
 ```toml
 [dependencies]
-masterror = { version = "0.28", default-features = false }
+masterror = { version = "0.31.1", default-features = false }
 ```
 
 ## alloc обязателен
@@ -90,7 +90,7 @@ CI-задача `no_std` (`.github/workflows/ci.yml`) проверяет эти 
 
 ```toml
 [dependencies]
-masterror = { version = "0.28", default-features = false }
+masterror = { version = "0.31.1", default-features = false }
 
 [features]
 std = ["masterror/std"]
@@ -100,7 +100,7 @@ std = ["masterror/std"]
 
 ```toml
 [dependencies]
-masterror = { version = "0.28", features = ["axum", "tracing", "metrics"] }
+masterror = { version = "0.31.1", features = ["axum", "tracing", "metrics"] }
 ```
 
 Поскольку `AppErrorKind`, `AppCode` и типы на проводе живут в ядре `no_std`,
@@ -110,7 +110,7 @@ masterror = { version = "0.28", features = ["axum", "tracing", "metrics"] }
 
 ## Тулчейн
 
-Крейт нацелен на edition 2024 с `rust-version = "1.96"` в `Cargo.toml`.
+Крейт нацелен на edition 2024 с `rust-version = "1.99"` в `Cargo.toml`.
 `core::error::Error` (основа цепочек источников в `no_std`) стабилен начиная с
 Rust 1.81, поэтому никакие nightly-функции не задействованы.
 
